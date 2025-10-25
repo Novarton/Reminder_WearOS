@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.wear.widget.BoxInsetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:padding="12dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp">
+
+            <!-- Título -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+
+                <ImageView
+                    android:src="@android:drawable/ic_menu_edit"
+                    app:tint="@android:color/holo_blue_light"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginRight="4dp"/>
+
+                <EditText
+                    android:id="@+id/edtTitulo"
+                    android:hint="Recordatorio"
+                    android:textSize="12sp"
+                    android:textColor="@android:color/white"
+                    android:layout_width="110dp"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:singleLine="true"/>
+            </LinearLayout>
+
+            <!-- Hora -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:src="@android:drawable/ic_lock_idle_alarm"
+                    app:tint="@android:color/holo_orange_light"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginRight="4dp"/>
+
+                <TimePicker
+                    android:id="@+id/timePicker"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:timePickerMode="spinner"/>
+
+            </LinearLayout>
+
+            <!-- Botón Guardar -->
+            <ImageButton
+                android:id="@+id/btnGuardar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/save_24px"
+                android:contentDescription="@string/guardar"
+                android:background="@drawable/background_circle_green"
+                android:padding="10dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="14dp"
+                app:tint="@android:color/white"
+                android:layout_gravity="center"/>
+
+            <ImageButton
+                android:id="@+id/btnRecordatorios"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:background="@drawable/background_circle_orange"
+                android:src="@drawable/arrow_forward_24px"
+                app:tint="@android:color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.wear.widget.BoxInsetLayout>
+
